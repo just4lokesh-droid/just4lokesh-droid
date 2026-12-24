@@ -26,6 +26,12 @@
 - **120+ Websites** Delivered Across Healthcare, B2B Manufacturing, D2C, Real Estate & SaaS
 - **Direct 1-on-1 Execution** — 100% domain, hosting & code ownership
 
+## Verified Profiles Across the Web
+- 🎨 **Behance Portfolio:** [behance.net/lokeshkr6](https://www.behance.net/lokeshkr6)
+- 📍 **Sulekha Business Listing:** [Freelancing with Lokesh (Laxmi Nagar, Delhi)](https://www.sulekha.com/freelancing-with-lokesh-laxmi-nagar-delhi-contact-address)
+- 💻 **GitHub Profile:** [github.com/just4lokesh-droid](https://github.com/just4lokesh-droid)
+- 🌐 **Official Website:** [freelancingwithlokesh.com](https://freelancingwithlokesh.com/)
+
 ---
 
 👉 **Explore Live Portfolio:** [https://freelancingwithlokesh.com/freelancing-work/](https://freelancingwithlokesh.com/freelancing-work/)  
